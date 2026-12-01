@@ -1,6 +1,6 @@
 # Summer 2027 Mechanical & Aerospace Engineering Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 802 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -811,4 +811,4 @@
 | **The Aerospace Corporation** | 2027 Aerospace Returning Interns | Greenbelt, MD +9 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/el-segundo-ca/xmlname-2027-aerospace-returning-interns_r016174) | Aug 29 |
 | **HNTB** | Returning Intern Engineer - Summer 2027 (Southeast Division) (For Current/Previous HNTB Interns ONLY) | Lake Mary, FL +9 | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/atlanta-ga/returning-intern-engineer----summer-2027--southeast-division---for-current-previous-hntb-interns-only-_r-30930-1) | Jul 28 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

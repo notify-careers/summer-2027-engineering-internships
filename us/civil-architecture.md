@@ -1,6 +1,6 @@
 # Summer 2027 Civil Engineering & Architecture Internships (US)
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 30 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -39,4 +39,4 @@
 | **Ulteig** | Summer 2027 Structural Engineer Intern | Fargo, ND +3 (remote) | [Apply](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=aacecb5f-f1bb-44c5-a781-8ba184602d00) | Sep 9 |
 | **Ulteig** | Summer 2027 Civil Engineer Intern- Renewables | Fargo, ND +3 (remote) | [Apply](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=c9c17e12-fd86-463f-bd55-121f52587ddd) | Sep 9 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

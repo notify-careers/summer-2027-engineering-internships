@@ -1,6 +1,6 @@
 # Summer 2027 Engineering Internships in Canada
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 14 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -30,4 +30,4 @@
 |---|---|---|---|---|
 | **Kiewit** | Geotechnical Engineering Intern - Kiewit Infrastructure Engineers - Summer 2027 - Oakville, ON | Ontario +1 | [Apply](https://kiewitcareers.kiewit.com/job/Oakville-Geotechnical-Engineering-Intern-Kiewit-Infrastructure-Engineers-Summer-2027-Oakville%2C-ON-ON/1432643700/) | Nov 18 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**

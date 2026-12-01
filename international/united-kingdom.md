@@ -1,6 +1,6 @@
 # Summer 2027 Engineering Internships in United Kingdom
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
 
 24 open roles. Last updated: 2026-11-30. [All lists](../README.md)
 
@@ -40,4 +40,4 @@
 | **AMD** | Summer 2027 Hardware Engineering Intern | Northern Ireland +1 | [Apply](https://globalcampus-amd.icims.com/jobs/102333/job) | Nov 26 🆕 |
 | **lowRISC CIC** | Summer internship – Digital Design Engineer | Cambridge +1 | [Apply](https://lowrisc.applytojob.com/apply/YDXpDtU0O2) | Oct 27 |
 
-> **This list updates weekly. [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) emails you new internships every 30 minutes, filtered to your field and location. Free to start.**
+> **This list updates weekly. Get new internships by email every 30 minutes with [Notify](https://app.notify.careers/signup?utm_source=github&utm_medium=list) ($5/month), or weekly for free.**
